@@ -1,0 +1,24 @@
+{
+    "name": "家庭学业管理助手",
+    "short_name": "学业助手",
+    "description": "帮助家长记录和分析孩子学习成绩，支持完全离线使用",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f4f6fb",
+    "theme_color": "#4f7ef8",
+    "orientation": "portrait-primary",
+    "lang": "zh-CN",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "education",
+        "productivity"
+    ],
+    "screenshots": []
+}
